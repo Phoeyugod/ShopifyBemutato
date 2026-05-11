@@ -1,0 +1,227 @@
+/* RESET */
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+  }
+  
+/* TELJES OLDAL KÖZÉPRE */
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-family:system-ui;
+    color:white;
+    background:black;
+  }
+  
+  /* WRAPPER (csillagok ne zavarjanak) */
+  .wrapper{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+  }
+  
+  /* SZÖVEG */
+  h1{
+    margin-bottom:10px;
+  }
+  
+  p{
+    max-width:300px;
+    margin-bottom:30px;
+    opacity:0.8;
+  }
+  
+  /* GOMB */
+  .btn{
+    padding:15px 30px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:16px;
+  }
+  
+  /* Shopify zöld gomb */
+  .primary{
+    background:#95BF47;
+    color:white;
+    box-shadow:0 0 20px rgba(149,191,71,0.5);
+  }
+  
+  .primary:hover{
+    transform:translateY(-3px);
+  }
+  
+  #stars, #stars2, #stars3 {
+    position:absolute;
+    top:0;
+    left:0;
+    width:2px;
+    height:2px;
+    background:#95BF47;
+    box-shadow:0 0 6px rgba(149,191,71,0.8);
+  }
+  
+  /* kis csillag */
+  #stars {
+    animation:animStar 50s linear infinite;
+    box-shadow:
+      100px 200px #95BF47,
+      300px 600px #b6d77a,
+      800px 400px #5e8e1b,
+      1200px 900px #95BF47,
+      1600px 200px #b6d77a,
+      400px 1400px #95BF47,
+      900px 1700px #5e8e1b,
+      1400px 300px #b6d77a;
+  }
+  
+  /* közepes */
+  #stars2 {
+    animation:animStar 100s linear infinite;
+    width:3px;
+    height:3px;
+    box-shadow:
+      500px 200px #b6d77a,
+      900px 600px #95BF47,
+      1500px 800px #5e8e1b,
+      200px 900px #95BF47,
+      1700px 100px #b6d77a;
+  }
+  
+  /* nagy */
+  #stars3 {
+    animation:animStar 150s linear infinite;
+    width:4px;
+    height:4px;
+    box-shadow:
+      1200px 300px #95BF47,
+      400px 800px #b6d77a,
+      1500px 1200px #5e8e1b;
+  }
+  
+  @keyframes animStar {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-2000px); }
+  }
+  /* ===== SHOPIFY DESIGN ===== */
+  
+  .screen{
+    position:fixed;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    z-index:2;
+  }
+  
+  .hidden{ display:none; }
+  
+  /* LOGO */
+  .logo-container{
+    padding:25px;
+    border-radius:30px;
+    background:rgba(149,191,71,0.08);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 40px rgba(149,191,71,0.3);
+    animation:float 3s ease-in-out infinite;
+  }
+  
+  .logo-container img{
+    width:200px;
+  }
+  
+  #nagyobblogo{
+    width:200px;
+    filter:drop-shadow(0 0 25px rgba(149,191,71,0.6));
+    animation:float 4s ease-in-out infinite;
+  }
+  
+  /* DOTS */
+  .dots{
+    display:flex;
+    gap:10px;
+    margin-top:30px;
+  }
+  
+  .dots span{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#95BF47;
+    animation:blink 1.4s infinite;
+  }
+  
+  .dots span:nth-child(2){ animation-delay:0.2s; }
+  .dots span:nth-child(3){ animation-delay:0.4s; }
+  
+  /* TEXT */
+  h1{
+    color:#95BF47;
+    font-size:32px;
+    margin-bottom:15px;
+    text-shadow:0 0 10px rgba(149,191,71,0.5);
+  }
+  
+  p{
+    font-size:15px;
+    opacity:0.8;
+    text-align:center;
+    max-width:300px;
+    margin-bottom:40px;
+  }
+  
+  /* BUTTONS */
+  .btn{
+    width:260px;
+    padding:15px;
+    margin:10px;
+    border-radius:50px;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.25s;
+    color:white;
+  }
+  
+  /* Shopify zöld gomb */
+  .primary{
+    background:linear-gradient(135deg, #95BF47, #5e8e1b);
+    box-shadow:0 8px 30px rgba(149,191,71,0.4);
+  }
+  
+  .primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 35px rgba(149,191,71,0.7);
+  }
+  
+  /* másodlagos */
+  .secondary{
+    background:rgba(149,191,71,0.08);
+    border:1px solid #95BF47;
+  }
+  
+  .secondary:hover{
+    background:rgba(149,191,71,0.15);
+  }
+  
+  /* ANIMÁCIÓK */
+  @keyframes blink{
+    0%,100%{opacity:.3}
+    50%{opacity:1}
+  }
+  
+  @keyframes float{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-10px)}
+    100%{transform:translateY(0)}
+  }
